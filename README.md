@@ -45,4 +45,4 @@ Lifelong learning drives me to keep exploring new tools and technologies in DevO
 
 ## 🔗 Connect
 - LinkedIn: [Dimon Onakorame](www.linkedin.com/in/onakorame-dimon-59b841227)
-- Blog: 
+- Blog: [dimon-labs](https://dimon-labs.gitbook.io/dimon-labs/)
