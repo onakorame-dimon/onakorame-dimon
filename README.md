@@ -3,7 +3,7 @@
 DevOps & Cloud Infrastructure Engineer focused on building scalable, reliable systems.
 
 
-## 🧭 About Me
+##  About Me
 I’m a technically skilled, certification-backed IT professional with a strong foundation in cloud infrastructure, networking, and scripting. 
 
 I have hands-on experience supporting enterprise-scale infrastructure and cloud platforms, and I’m passionate about building systems that are reliable, efficient, and easy to scale. 
@@ -11,7 +11,7 @@ I have hands-on experience supporting enterprise-scale infrastructure and cloud 
 Lifelong learning drives me to keep exploring new tools and technologies in DevOps and cloud engineering.
 
 
-## 🛠 Core Skills
+##  Core Skills
 - **Cloud:** Azure, AWS 
 
 - **Networking:** IP Networking (VPN, BGP, DNS etc.), Firewalls, Load Balancing
@@ -25,7 +25,7 @@ Lifelong learning drives me to keep exploring new tools and technologies in DevO
 - **Tools:** Visual Studio Code, Postman, Cisco Modeling Lab (network simulation), Wireshark (network packet analysis), Fiddler (HTTP debugging)
 
 
-## 📜 Certifications
+##  Certifications
 <p align="left">
   <img src="cert_badges/Az500_badge.png" alt="AZ-500" height="2000" width="120" />
   <img src="cert_badges/Az700_badge.png" alt="AZ-700" width="120"/>
@@ -35,13 +35,6 @@ Lifelong learning drives me to keep exploring new tools and technologies in DevO
   <img src="cert_badges/AI_badge.png" alt="AI" width="120"/>
 </p>
 
-## 🚧 Current Focus
--  Microservices Infrastructure
-- Cloud-native technologies
-
-## 📌 Selected Work
-- 
-- 
 
 ## 🔗 Connect
 - LinkedIn: [Dimon Onakorame](www.linkedin.com/in/onakorame-dimon-59b841227)
